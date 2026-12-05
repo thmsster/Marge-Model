@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CONTACT</title>
+    <link rel="stylesheet" href="css/contact.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">
+        <a href="index.html">
+            <img src="resourses/logo2.svg" alt="Логотип компании">
+        </a>
+    </div>
+
+    <button class="burger-btn" id="burgerBtn">
+        <span></span>
+        <span></span>
+        <span></span>
+    </button>
+
+    <nav id="mainNav">
+        <ul>
+            <li><a href="index.html">HOME</a></li>
+            <li class="dropdown">
+                <a href="#">WOMEN</a>
+                <ul class="dropdown-menu">
+                    <li><a href="womenmain.html">Main</a></li>
+                    <li><a href="wdev.html">Development</a></li>
+                </ul>
+            </li>
+            <li class="dropdown">
+                <a href="#">MEN</a>
+                <ul class="dropdown-menu">
+                    <li><a href="mmain.html">Main</a></li>
+                    <li><a href="mdev.html">Development</a></li>
+                </ul>
+            </li>
+            <li><a href="become.html">BECOME A MODEL</a></li>
+            <li><a href="blog.html">BLOG</a></li>
+            <li><a href="contact.html">CONTACT US</a></li>
+            <li><a href="favourites.html">FAVOURITES</a></li>
+        </ul>
+
+        <div class="mobile-social-icons">
+            <a href="https://www.instagram.com/margemodel_agency" target="_blank">
+                <img src="resourses/insta.svg" alt="Instagram">
+            </a>
+            <a href="https://t.me/margemodel" target="_blank">
+                <img src="resourses/telegram.svg" alt="Telegram">
+            </a>
+            <a href="mailto:margemodelagency@mail.com" target="_blank">
+                <img src="resourses/email.svg" alt="Email">
+            </a>
+        </div>
+    </nav>
+
+    <div class="social-icons">
+        <a href="https://www.instagram.com/margemodel_agency" target="_blank">
+            <img src="resourses/insta.svg" alt="Instagram">
+        </a>
+        <a href="https://t.me/margemodel" target="_blank">
+            <img src="resourses/telegram.svg" alt="Telegram">
+        </a>
+        <a href="mailto:margemodelagency@mail.com" target="_blank">
+            <img src="resourses/email.svg" alt="Email">
+        </a>
+    </div>
+</header>
+
+<main>
+    <section class="contact-section">
+        <h2>CONTACT US</h2>
+
+        <div class="contact-wrapper">
+            <div class="contact-info">
+                <div class="contact-logo">
+                    <img src="resourses/logo3.svg" alt="Логотип компании">
+                </div>
+
+                <div class="social-icons2">
+                    <a href="#" class="icon-item" data-copy="margemodel_agency">
+                        <img src="resourses/insta2.svg" alt="Instagram">
+                        <span class="icon-text">margemodel_agency</span>
+                    </a>
+                    
+                    <a href="#" class="icon-item" data-copy="@margemodel">
+                        <img src="resourses/telegram2.svg" alt="Telegram">
+                        <span class="icon-text">@margemodel</span>
+                    </a>
+                    
+                    <a href="#" class="icon-item" data-copy="margemodelagency@mail.com">
+                        <img src="resourses/email2.svg" alt="Email">
+                        <span class="icon-text">margemodelagency@mail.com</span>
+                    </a>
+                </div>
+            </div>
+
+            <div class="contact-map">
+                <iframe 
+                    src="https://yandex.ru/map-widget/v1/?ll=27.595922,53.912813&z=15" 
+                    width="100%" 
+                    height="100%" 
+                    frameborder="0"
+                    style="border:0; border-radius: 12px;"
+                    allowfullscreen>
+                </iframe>
+            </div>
+        </div>
+    </section>
+
+    <section class="feedback-section">
+        <h2>FEEDBACK FORM</h2>
+
+        <form class="feedback-form" id="feedbackForm" novalidate>
+            <div class="form-group" data-field="name">
+                <label for="name">Name <span class="required">*</span></label>
+                <div class="input-wrapper">
+                    <input type="text" id="name" name="name" autocomplete="name">
+                    <span class="validation-icon"></span>
+                </div>
+                <small class="field-hint">Enter your first and last name (e.g. Anna Smith)</small>
+                <small class="field-error"></small>
+            </div>
+
+            <div class="form-group" data-field="email">
+                <label for="email">Email <span class="required">*</span></label>
+                <div class="input-wrapper">
+                    <input type="email" id="email" name="email" autocomplete="email">
+                    <span class="validation-icon"></span>
+                </div>
+                <small class="field-hint">Example: name@example.com</small>
+                <small class="field-error"></small>
+            </div>
+
+            <div class="form-group" data-field="message">
+                <label for="message">Message <span class="required">*</span></label>
+                <div class="input-wrapper">
+                    <input type="text" id="message" name="message">
+                    <span class="validation-icon"></span>
+                </div>
+                <small class="field-hint">At least 10 characters</small>
+                <small class="field-error"></small>
+            </div>
+
+            <button type="submit" class="submit-btn" id="submitBtn" disabled>SUBMIT</button>
+            <div class="form-status" id="formStatus"></div>
+        </form>
+    </section>
+</main>
+
+<footer>
+    <div class="logo">
+        <a href="index.html">
+            <img src="resourses/logo2.svg" alt="Логотип компании">
+        </a>
+    </div>
+    <div class="copyright">
+        <p>Copyrights © 2026 All Rights Reserved</p>
+    </div>
+    <div class="social-icons">
+        <a href="https://www.instagram.com" target="_blank">
+            <img src="resourses/insta.svg" alt="Instagram">
+        </a>
+        <a href="https://t.me" target="_blank">
+            <img src="resourses/telegram.svg" alt="Telegram">
+        </a>
+        <a href="https://mail.google.com" target="_blank">
+            <img src="resourses/email.svg" alt="Email">
+        </a>
+    </div>
+</footer>
+
+<script src="js/script.js"></script>
+<script src="js/copy.js"></script>
+<script src="js/validation.js"></script>
+</body>
+</html>
